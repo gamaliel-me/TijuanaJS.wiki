@@ -14,13 +14,13 @@
 
 **Estructura**
 
--App
-	~Builder.ts
-	~Start.ts
-	-Config
-		~Settings.ts
--Directives
-	-MyNavbar
+-App\
+	~Builder.ts\
+	~Start.ts\
+	-Config\
+		~Settings.ts\
+-Directives\
+	-MyNavbar\
 		~MyNavbar.ts
 		~MyNavbar.html
 	-Edit
